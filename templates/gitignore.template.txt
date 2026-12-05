@@ -1,0 +1,13 @@
+# Secrets — never commit to git (store actual secrets in ../.secrets/<project>/)
+.env
+.env.*
+*.pem
+*.key
+
+# Data exports: often contain personal data. Remove this line if exports should be tracked in git.
+inputs/data/
+
+# OS junk and temporary Office files
+.DS_Store
+Thumbs.db
+~$*
